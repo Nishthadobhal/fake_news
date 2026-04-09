@@ -2,6 +2,8 @@ import streamlit as st
 import pickle
 import re
 from nltk.stem.porter import PorterStemmer
+import nltk
+nltk.download('stopwords')
 
 # load model
 model = pickle.load(open('model.pkl', 'rb'))
